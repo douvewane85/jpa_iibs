@@ -1,0 +1,20 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="JPAIIBS">
+        <!-- Provider JPA(Hibernate) -->
+        <provider>
+            org.hibernate.jpa.HibernatePersistenceProvider
+        </provider>
+        <!-- Propriétés de connexion à la base de données -->
+        <properties>
+            <property  name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:8889/jpa_iibs"/>
+            <property name="jakarta.persistence.jdbc.user" value="root"/>
+            <property name="jakarta.persistence.jdbc.password" value="root"/>
+            <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+
+        <!-- Propriétés spécifiques au provider Hibernate -->
+            <property name="hibernate.dialect" value="org.hibernate.dialect.MySQLDialect"/>
+            <property name="hibernate.hbm2ddl.auto" value="create"/>
+            <property name="hibernate.show_sql" value="true"/>
+        </properties>
+     </persistence-unit>
+</persistence>
